@@ -1,31 +1,74 @@
-![XynTime — A day in bloom](banner.svg)
+<p align="center">
+  <img src="media/header.png" width="100%" alt="XynTime for Android · One petal for every hour. Fully offline, no account, no ads.">
+</p>
 
-# XynTime for Android
+<p align="center">
+  <strong><a href="https://github.com/Xyplixt/XynTime/releases">Download the Android beta ↓</a></strong> &nbsp; · &nbsp;
+  <a href="#install-and-update">Installation</a> &nbsp; · &nbsp;
+  <a href="PRIVACY.md">Privacy</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Xyplixt/XynTime/issues/new/choose">Report a bug</a>
+</p>
 
-See how much time your screen was active and unlocked. Each hour has a petal. As you spend time on your phone, that petal folds inward. Tap it to see the minutes and pickups behind its shape.
+XynTime measures how long your phone is **active and unlocked**. Spend ten minutes with two apps side by side and Home counts ten minutes. The Apps tab shows Android’s separate breakdown by app.
 
-[Download the beta](https://github.com/Xyplixt/XynTime/releases) · [Report an issue](https://github.com/Xyplixt/XynTime/issues/new/choose) · [Privacy](PRIVACY.md)
+## A day in the Garden
 
-## Explore your day
+Each day starts with 24 open petals. As you use your phone, the petal for that hour folds inward. Tap it to see how many minutes you spent there and how often you picked up your phone.
 
-- **Home** shows your current session, pickups and hourly activity. The arrow compares today with the same point yesterday.
-- **Apps** shows Android foreground time by app. Set a reminder or group several apps under one rule.
-- **Garden** lets you browse daily lotuses, see sessions around the Konark wheel and check how often you returned to the phone.
+<p align="center">
+  <img src="media/lotus.gif" width="32%" alt="Lotus animation showing individual hours and pickup counts">
+  <img src="media/konark.webp" width="32%" alt="Konark wheel with active sessions marked around the outer ring">
+  <img src="media/fragment.webp" width="32%" alt="Fragment showing quick returns clustered after midnight">
+</p>
 
-Device time and app time can differ, especially when two apps are visible at once. XynTime measures the screen itself for Home. It does not add up app timers.
+| Lotus | Konark | Fragment |
+| --- | --- | --- |
+| Which hours stayed quiet? Browse the calendar to compare blooms. | When did you use your phone? Zoom into the wheel to follow a session. | Was it one long visit or lots of quick checks? See where short sessions cluster. |
 
-## Install
+## From the first pickup to bedtime
 
-From Releases, choose the APK in the beta's Assets section. The ZIP and tar.gz that GitHub generates contain this documentation. Android may ask you to allow installation from your browser or file manager. Only install a build whose origin you trust.
+<p align="center">
+  <img src="media/home.webp" width="32%" alt="Home showing the live session, six pickups and hourly activity">
+  <img src="media/rules.webp" width="32%" alt="Apps showing a Bedtime rule and its on or off control">
+  <img src="media/sleep.webp" width="32%" alt="Sleep protection showing the night's activity under a moonlit landscape">
+</p>
 
-No account is required. Usage Access enables app totals and helps recover missed events. Accessibility is optional for blocking. It uses window changes for selected apps and can return you to Home. Floating reminders have a separate permission. Some devices allow video playback in a floating window even during a block.
+- **Home** shows your current session, pickups and remaining budget. The arrow compares today with the same time yesterday.
+- **Apps → Rules** lets you give several apps one shared limit or block them during quiet hours. For a softer limit, set a reminder and choose whether to extend it.
+- **Sleep protection** shows screen activity during your chosen hours across seven nights. It doesn’t estimate how long you slept.
+- **Profile → All Insights** compares 7 or 28 days and shows short checks, busy hours and session extensions.
 
-## Moving from the 4.8 preview
+## Offline by design
 
-Keep the old installation until you verify your history. On Android 8 or later, use **Profile → Settings → Backup & transfer → Encrypted local backup** in 4.8. Store the file and passphrase safely. In the new installation choose **Restore encrypted backup** and include settings. Recreate blocking rules and grant permissions again. Disable the old tracker and its blocking service once the transfer is verified.
+XynTime has **no Android Internet permission**. There’s no sign-in, cloud sync or in-app update check. You can export an encrypted backup under **Profile → Settings → Backup & transfer**. Keep your passphrase somewhere safe. Android’s own backup and device transfer settings may also apply.
 
-## Feedback
+<details>
+<summary><strong>Which permissions do I need?</strong></summary>
 
-If a rule misses a launch, include your phone model, Android version and how you opened the app. Please keep personal details, backups and usage histories out of public issues.
+Choose during setup or revisit **Profile → Settings → Permissions**.
 
-Maintained by [Xyplixt](https://github.com/Xyplixt). This repository hosts Android releases and documentation. See [beta terms](LICENSE) and [credits](NOTICES.md).
+- **Usage access** provides app totals and helps recover missed screen events.
+- **Accessibility** is optional for app blocking. It identifies selected app windows and can return you to Home. XynTime doesn’t request screen contents.
+- **Notifications and live updates** show reminders and countdowns on supported devices.
+- **Display over other apps** shows floating reminder buttons.
+- **Unrestricted battery** can help if your phone interrupts tracking.
+
+Blocking and picture-in-picture behavior can vary by device. See the [privacy policy](PRIVACY.md) for details.
+
+</details>
+
+## Install and update
+
+1. Open [GitHub Releases](https://github.com/Xyplixt/XynTime/releases) and select the newest published beta.
+2. Under **Assets**, download the file ending in **.apk**. The ZIP and tar.gz archives contain this repository’s documentation.
+3. Open the APK on Android. For an update, install over the existing version to keep your history.
+
+**Updates are manual.** Return to Releases when you want a new version. If there’s no APK listed, that release isn’t available yet.
+
+### Moving from the 4.8 preview
+
+The 4.8 preview uses a different Android package. On Android 8 or later, create an encrypted local backup in 4.8 and restore it with settings in the new app. Recreate blocking rules and grant permissions again. Verify your history before removing the preview.
+
+---
+
+[Xyplixt](https://github.com/Xyplixt) &nbsp; · &nbsp; [Beta license](LICENSE) &nbsp; · &nbsp; [Credits](NOTICES.md) &nbsp; · &nbsp; [Privacy](PRIVACY.md)
