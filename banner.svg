@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="XynTime by Xyplixt. A day in bloom.">
+<defs>
+<radialGradient id="shade"><stop stop-color="#473426"/><stop offset="1" stop-color="#0d0c13"/></radialGradient>
+<linearGradient id="silk" x1="0" x2="0" y1="1" y2="0"><stop stop-color="#805bce"/><stop offset="1" stop-color="#ffdb85"/></linearGradient>
+<g id="petal" fill="none" stroke="url(#silk)">
+<path d="M0 -22Q-28 -88 0 -149Q28 -88 0 -22Z" stroke-width="1.7"/>
+<path d="M0 -22Q-16 -88 0 -149Q16 -88 0 -22L0 -149" opacity=".75"/>
+<circle cy="-157" r="2" fill="#f6dba0" stroke="none"/>
+</g>
+<g id="sector"><use href="#petal"/><use href="#petal" transform="rotate(15) scale(.84)"/><use href="#petal" transform="rotate(30) scale(.97)"/><use href="#petal" transform="rotate(45) scale(.71)"/></g>
+</defs>
+<rect width="1280" height="380" fill="#0d0c13"/>
+<circle cx="991" cy="190" r="330" fill="url(#shade)"/>
+<g transform="translate(991 190)">
+<g stroke="#bba4e8" opacity=".19" fill="none"><circle r="70"/><circle r="98"/><circle r="126"/><circle r="172"/><circle r="186"/><circle r="215"/><circle r="264"/></g>
+<use href="#sector"/><use href="#sector" transform="rotate(60)"/><use href="#sector" transform="rotate(120)"/><use href="#sector" transform="rotate(180)"/><use href="#sector" transform="rotate(240)"/><use href="#sector" transform="rotate(300)"/>
+<circle r="20" stroke="#edc771" fill="none"/><circle r="8" fill="#f4cd70"/>
+</g>
+<g font-family="sans-serif" fill="#f1c873"><text x="82" y="96" letter-spacing="6" font-size="18">XYPLIXT   /   ANDROID</text><text x="75" y="220" font-family="serif" font-size="117" fill="#fff5e5">XynTime</text><text x="82" y="294" font-size="31" fill="#d1badf">A day in bloom.</text></g>
+</svg>
